@@ -1,0 +1,4 @@
+interface:
+  display_name: "UPS POD and Shipment Filing"
+  short_description: "从运单表经EGO Lite抓取签收证明并按Shipment归档"
+  default_prompt: "从运单号表开始，用EGO Lite采集UPS签收证明PDF，完成后按表中的Shipment分类归档并生成结果报告。"
